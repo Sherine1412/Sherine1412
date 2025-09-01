@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Sherine-Banner.png" alt="Sherine Banner" width="100%" />
+  <img src="sherine_banner.png" alt="Sherine Banner" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Sherine</h1>
