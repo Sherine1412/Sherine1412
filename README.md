@@ -12,7 +12,7 @@
   <a href="mailto:mathiyalagumeenal@gmail.com">
     <img src="https://img.shields.io/badge/📧 Email-me-red?style=for-the-badge" />
   </a>
-  <a href="https://www.linkedin.com/in/nagarajdev/">
+  <a href="https://www.linkedin.com/in/sherine/">
     <img src="https://img.shields.io/badge/🔗 LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
@@ -46,10 +46,10 @@
 ### 📊 GitHub Insights  
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nagaraj-dev&show_icons=true&theme=radical" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nagaraj-dev&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sherine-dev&show_icons=true&theme=radical" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sherine-dev&theme=radical" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nagaraj-dev&layout=compact&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sherine-dev&layout=compact&theme=radical" />
 </p>
